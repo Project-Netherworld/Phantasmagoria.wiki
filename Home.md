@@ -1,0 +1,1 @@
+Welcome to the Phantasmagoria wiki! This is the Frontend for the Netherworld ecosystem, meaning it holds all the files associated with the client part of the ecosystem, specifically providing the interface for social media sites (e.g. Discord). 
