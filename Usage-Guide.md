@@ -57,6 +57,6 @@ For example, here is a short story created from this command:
 ![An example of a short story generated. "Once upon a time, the world was ruled by gods."](https://github.com/Project-Netherworld/.github/blob/main/images/image2.png?raw=true)
  
  ### Changing a Bot's Settings on the Fly
- `/change_settings` allows a user to change a bot's settings via discord slash command. Like the previous section, all of the commands will not be explained here for brevity's sake. Please look towards the settings builder wiki for that. The key difference is the limitations of this command and removal of certain settings, such as the prompt, as those settings typically take much longer to edit. 
+ `/change_settings` allows a user to change a bot's settings via discord slash command. Like the previous section, all of the commands will not be explained here for brevity's sake, and instead, one can find an explanation on the [Settings Builder wiki](https://github.com/Project-Netherworld/IdolaDeus/wiki/List-of-Setting-Descriptions). The key difference is the limitations of this command and the removal of certain settings, such as the prompt, as those settings typically take much longer to edit. 
 
 ![Image of the settings being changed.](https://github.com/Project-Netherworld/.github/blob/main/images/image3.png?raw=true)
