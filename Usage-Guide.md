@@ -3,7 +3,7 @@ The Front End is the primary attraction of this ecosystem, as it has the most fe
 
 # Running the Program
 0. Have the [Ayakashi Backend](https://github.com/Project-Netherworld/Ayakashi) currently running. 
-1. **It is imperative to make sure that the configuration file that you downloaded from the settings builder is with the config folder. Otherwise, the program will not work properly.**
+1. **It is imperative to make sure that the configuration file that you downloaded from the settings builder is with the config folder. Otherwise, the program will not work properly. If you do not have said folder, you will need to make it within the same directory as the Front End.**
 2. **To run the program, you will need to pass the configuration file like such:**
 `python netherworld_main “your_config_file_here.json”`. Some installations of Python 3 utilize `python3` as a prefix to run python commands instead, so if this is the case, run the command as such instead:
 `python3 netherworld_main “your_config_file_here.json”`
