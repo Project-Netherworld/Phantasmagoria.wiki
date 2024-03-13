@@ -2,20 +2,23 @@
 The Front End is the primary attraction of this ecosystem, as it has the most features, namely, it takes advantage of features added in by Discord, called slash commands, which are commands that can link back to functions predefined by the developer, with the advantage of a convenient interface for users.
 
 # Running the Program
-1. **It is imperative to make sure that your configuration file that you downloaded from the settings builder is with the config folder. Otherwise, the program will not work properly and will crash.**
+0. Have the [Ayakashi Backend](https://github.com/Project-Netherworld/Ayakashi) currently running. 
+1. **It is imperative to make sure that the configuration file that you downloaded from the settings builder is with the config folder. Otherwise, the program will not work properly.**
 2. **To run the program, you will need to pass the configuration file like such:**
 `python netherworld_main “your_config_file_here.json”`. Some installations of Python 3 utilize `python3` as a prefix to run python commands instead, so if this is the case, run the command as such instead:
 `python3 netherworld_main “your_config_file_here.json”`
-3. You'll be able to verify that the program works if your chat bot is online(marked off by a green dot near their profile picture), and on top of that, has access to slash commands as seen below:![Picture of the settings, including all the slash commands pulled up.](https://github.com/Project-Netherworld/.github/blob/main/images/image30.png?raw=true)
+3a. If you are utilizing the discord frontend, you'll be able to verify that the program works if your chatbot is online(marked off by a green dot near their profile picture), and on top of that, has access to slash commands as seen below:![Picture of the settings, including all the slash commands pulled up.](https://github.com/Project-Netherworld/.github/blob/main/images/image30.png?raw=true)
 
 If your bot is not online, it likely is a problem to deal with either the program or your bot’s token setting. If slash commands do not show up, there is an issue with your main_guild_id setting.
 
+3b. If you are utilizing the terminal front end, you'll be able to verify that the program works if your chatbot responds to one of your messages. 
+
 # Using the Bot: Discord
 ## Chatting
-Using the bot is as simple as talking talking to it! If `Conditional Response Only?` wasn't checked, you can send any message to a channel the bot is enabled in, and it will automatically reply. Otherwise, call it by one of its nicknames for what you put in `Bot Nicknames` for its settings file, mentioning it, or replying to any of its messages. 
+Using the bot is as simple as talking to it! If `Conditional Response Only?` wasn't checked, you can send any message to a channel the bot is enabled in, and it will automatically reply. Otherwise, call it by one of its nicknames for what you put in `Bot Nicknames` for its settings file, mentioning it, or replying to any of its messages. 
 
 ## Slash commands
-Using each slash command is as simple as typing / and then the commands name. This section will describe the commands in brief, however, much of the command is documented through the discord command descriptions as seen in the below screenshot:
+Using each slash command is as simple as typing / and then the command's name. This section will describe the commands in brief, however, much of the command is documented through the discord command descriptions as seen in the below screenshot:
 
 ### Displaying a Chatbot's memories
 For instance, if a user were to use `/display_memories`, the chatbot’s memory would be displayed as such:
