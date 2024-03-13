@@ -9,7 +9,7 @@ The Front End is the primary attraction of this ecosystem, as it has the most fe
 `python3 netherworld_main “your_config_file_here.json”`
 3a. If you are utilizing the discord frontend, you'll be able to verify that the program works if your chatbot is online(marked off by a green dot near their profile picture), and on top of that, has access to slash commands as seen below:![Picture of the settings, including all the slash commands pulled up.](https://github.com/Project-Netherworld/.github/blob/main/images/image30.png?raw=true)
 
-If your bot is not online, it likely is a problem to deal with either the program or your bot’s token setting. If slash commands do not show up, there is an issue with your main_guild_id setting.
+If your bot is not online, it likely is a problem to deal with either the program or your bot’s `token` setting. If slash commands do not show up, there is an issue with your `main_guild_id` setting.
 
 3b. If you are utilizing the terminal front end, you'll be able to verify that the program works if your chatbot responds to one of your messages. 
 
